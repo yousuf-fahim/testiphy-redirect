@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Testiphy এখন Biology Haters-এ</title>
+  <meta name="description" content="Testiphy বন্ধ হয়েছে। পরীক্ষা, ক্লাস ও পড়াশোনা—সবকিছু এখন Biology Haters ওয়েবসাইটে।">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://biologyhaters.com/">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="Testiphy এখন Biology Haters-এ">
+  <meta property="og:description" content="পরীক্ষা, ক্লাস ও পড়াশোনা—সবকিছু এখন এক ওয়েবসাইটে।">
+  <meta property="og:image" content="/images/biology_logo.jpg">
+  <link rel="icon" href="/images/testiphy_logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --yellow: #fcc419;
+      --yellow-dark: #e5ac00;
+      --ink: #161616;
+      --muted: #5c5c5c;
+      --bg: #faf8f2;
+      --card: #ffffff;
+      --violet: #8b5cf6;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(60rem 30rem at 50% -10%, #fff3c4 0%, transparent 60%),
+        var(--bg);
+      display: grid;
+      place-items: center;
+      min-height: 100dvh;
+      padding: max(1rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 30rem;
+      background: var(--card);
+      border: 1px solid #eee7d2;
+      border-radius: 1.25rem;
+      box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 40px -12px rgba(0,0,0,.12);
+      padding: clamp(1.5rem, 5vw, 2.5rem);
+      text-align: center;
+    }
+    .logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(.75rem, 4vw, 1.25rem);
+      margin-bottom: 1.5rem;
+    }
+    .logo {
+      width: clamp(3.5rem, 16vw, 4.5rem);
+      aspect-ratio: 1;
+      border-radius: 1rem;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      flex: none;
+    }
+    .logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .logo.old { background: #f4f0ff; padding: .6rem; opacity: .55; filter: grayscale(.4); }
+    .logo.new { background: #fff; border: 2px solid var(--yellow); box-shadow: 0 6px 18px -6px rgba(252,196,25,.6); }
+    .arrow { color: var(--muted); font-size: 1.5rem; line-height: 1; }
+    .badge {
+      display: inline-block;
+      font-size: .8rem;
+      font-weight: 600;
+      color: #7a5c00;
+      background: #fff3c4;
+      border-radius: 999px;
+      padding: .2rem .75rem;
+      margin-bottom: .75rem;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 5.5vw, 1.85rem);
+      line-height: 1.3;
+      font-weight: 700;
+      margin-bottom: .75rem;
+    }
+    h1 .hl { background: linear-gradient(transparent 62%, var(--yellow) 62%); padding: 0 .15em; }
+    p { color: var(--muted); font-size: clamp(.98rem, 3.6vw, 1.05rem); }
+    p + p { margin-top: .5rem; }
+    strong { color: var(--ink); font-weight: 600; }
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      width: 100%;
+      margin-top: 1.75rem;
+      padding: .95rem 1.25rem;
+      min-height: 3.25rem;
+      background: var(--yellow);
+      color: var(--ink);
+      font: inherit;
+      font-size: 1.08rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: .85rem;
+      transition: background .15s, transform .15s;
+    }
+    .cta:hover { background: var(--yellow-dark); }
+    .cta:active { transform: scale(.98); }
+    .cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+    .cta svg { width: 1.1em; height: 1.1em; }
+    .timer {
+      margin-top: 1rem;
+      font-size: .9rem;
+      color: var(--muted);
+      min-height: 1.5em;
+    }
+    .timer button {
+      font: inherit;
+      color: var(--ink);
+      background: none;
+      border: 0;
+      padding: .25rem .4rem;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .bar {
+      height: 3px;
+      background: #f1ecdc;
+      border-radius: 3px;
+      overflow: hidden;
+      margin-top: .5rem;
+    }
+    .bar span { display: block; height: 100%; width: 100%; background: var(--yellow); transform-origin: left; }
+    .url { margin-top: 1.25rem; font-size: .85rem; color: #8a8a8a; }
+    .url a { color: inherit; }
+    @media (prefers-reduced-motion: no-preference) {
+      main { animation: rise .4s ease-out both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logos" aria-hidden="true">
+      <div class="logo old"><img src="/images/testiphy_logo.webp" alt="" width="256" height="256"></div>
+      <span class="arrow">→</span>
+      <div class="logo new"><img src="/images/biology_logo.jpg" alt="" width="833" height="833"></div>
+    </div>
+
+    <span class="badge">Testiphy আর চালু নেই</span>
+    <h1>সবকিছু এখন <span class="hl">Biology Haters</span>-এ</h1>
+    <p>চিন্তার কিছু নেই—তোমার প্রতিষ্ঠান আগের মতোই সচল।</p>
+    <p>পরীক্ষা, ক্লাস আর পড়াশোনা এখন এক জায়গায়: <strong>Biology Haters</strong> ওয়েবসাইটে।</p>
+
+    <a class="cta" id="go" href="https://biologyhaters.com/">
+      নতুন ওয়েবসাইটে যাও
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <div class="timer" id="timer" hidden>
+      <span id="timer-text" aria-live="polite"></span>
+      <button type="button" id="stop">থামাও</button>
+      <div class="bar"><span id="bar"></span></div>
+    </div>
+
+    <p class="url"><a href="https://biologyhaters.com/">biologyhaters.com</a></p>
+  </main>
+
+  <script>
+    (function () {
+      var TARGET = "https://biologyhaters.com/";
+      var SECONDS = 10;
+      var bn = "০১২৩৪৫৬৭৮৯";
+      function toBn(n) { return String(n).replace(/\d/g, function (d) { return bn[d]; }); }
+
+      var timer = document.getElementById("timer");
+      var text = document.getElementById("timer-text");
+      var bar = document.getElementById("bar");
+      var stop = document.getElementById("stop");
+      var left = SECONDS, id;
+
+      function render() {
+        text.textContent = toBn(left) + " সেকেন্ডে নিজে থেকেই নিয়ে যাওয়া হবে।";
+        bar.style.transform = "scaleX(" + (left / SECONDS) + ")";
+      }
+
+      timer.hidden = false;
+      bar.style.transition = "transform 1s linear";
+      render();
+      id = setInterval(function () {
+        left -= 1;
+        if (left <= 0) { clearInterval(id); window.location.replace(TARGET); return; }
+        render();
+      }, 1000);
+
+      stop.addEventListener("click", function () {
+        clearInterval(id);
+        text.textContent = "স্বয়ংক্রিয় রিডাইরেক্ট বন্ধ করা হয়েছে।";
+        stop.remove();
+        bar.parentNode.remove();
+      });
+    })();
+  </script>
+</body>
+</html>
