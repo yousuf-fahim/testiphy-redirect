@@ -10,8 +10,14 @@
   <meta name="theme-color" content="#111111">
   <meta property="og:title" content="Testiphy-র পরীক্ষা এখন Biology Haters-এ">
   <meta property="og:description" content="ক্লাস, পড়াশোনা আর পরীক্ষা—সব এখন biologyhaters.com-এ।">
-  <meta property="og:image" content="/images/biology_logo.jpg">
-  <link rel="icon" href="/images/testiphy_logo.webp" type="image/webp">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://testiphy-redirect.vercel.app/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://testiphy-redirect.vercel.app/images/og.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,7 +40,9 @@
         radial-gradient(60rem 30rem at 50% -10%, #fff3c4 0%, transparent 60%),
         var(--bg);
       display: grid;
-      place-items: center;
+      grid-template-columns: minmax(0, 30rem);
+      justify-content: center;
+      align-content: center;
       min-height: 100dvh;
       padding: max(1rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
       line-height: 1.6;
@@ -66,8 +74,9 @@
       overflow: hidden;
       flex: none;
     }
+    .logo picture { display: contents; }
     .logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
-    .logo.old { background: #f4f0ff; padding: .6rem; opacity: .55; filter: grayscale(.4); }
+    .logo.old { background: #f4f0ff; padding: .6rem; }
     .logo.new { background: #fff; border: 2px solid var(--yellow); box-shadow: 0 6px 18px -6px rgba(252,196,25,.6); }
     .arrow { color: var(--muted); font-size: 1.5rem; line-height: 1; }
     .badge {
@@ -80,6 +89,8 @@
       padding: .2rem .75rem;
       margin-bottom: .75rem;
     }
+    h1, p { overflow-wrap: anywhere; }
+    .nw { white-space: nowrap; }
     h1 {
       font-size: clamp(1.45rem, 5.5vw, 1.85rem);
       line-height: 1.3;
@@ -146,18 +157,18 @@
 <body>
   <main>
     <div class="logos" aria-hidden="true">
-      <div class="logo old"><img src="/images/testiphy_logo.webp" alt="" width="256" height="256"></div>
+      <div class="logo old"><picture><source srcset="/images/testiphy_logo.webp" type="image/webp"><img src="/images/testiphy_logo.png" alt="" width="256" height="256"></picture></div>
       <span class="arrow">→</span>
-      <div class="logo new"><img src="/images/biology_logo.jpg" alt="" width="833" height="833"></div>
+      <div class="logo new"><img src="/images/biology_logo_240.jpg" alt="" width="240" height="240"></div>
     </div>
 
     <span class="badge">Testiphy আর চালু নেই</span>
-    <h1>পরীক্ষা এখন <span class="hl">Biology Haters</span> ওয়েবসাইটেই</h1>
+    <h1>পরীক্ষা এখন <span class="hl nw">Biology Haters</span> ওয়েবসাইটেই</h1>
     <p>Testiphy ছিল Biology Haters-এর পরীক্ষার প্ল্যাটফর্ম। এখন থেকে সব পরীক্ষা হবে সরাসরি <strong>biologyhaters.com</strong>-এ।</p>
     <p>ক্লাস, পড়াশোনা আর পরীক্ষা—সব এখন এক জায়গায়।</p>
 
     <a class="cta" id="go" href="https://biologyhaters.com/">
-      পরীক্ষা দিতে Biology Haters-এ যাও
+      <span class="nw">Biology Haters-এ যাও</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
 
